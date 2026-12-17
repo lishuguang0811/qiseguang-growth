@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: qiseguang-growth
+    runtime: docker
+    plan: free
+    envVars:
+      - key: SEED_DEMO
+        value: "true"
+      - key: COOKIE_SECURE
+        value: "true"

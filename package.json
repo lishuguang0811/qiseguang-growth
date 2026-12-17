@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "express": "^4.22.3"
+  },
+  "description": "七色光 · 儿童成长档案管理系统（一生一档）：特殊教育机构儿童档案、课堂记录、课表课时与个别化康复计划系统（单机构试点）",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "server.js",
+  "name": "yisheng-yidang",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/app.test.js"
+  },
+  "version": "1.3.0"
+}
