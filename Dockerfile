@@ -9,7 +9,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends python3 make g+
     && rm -rf /var/lib/apt/lists/*
 
 # HF Space 容器以 uid 1000 运行：建同 uid 用户，并保证 /app（含数据目录）可写
-RUN useradd --create-home --uid 1000 appuser \
+RUN useradd --create-home --uid 1001 appuser \
     && mkdir -p /app/data \
     && chown -R appuser:appuser /app
 ENV HOME=/home/appuser
